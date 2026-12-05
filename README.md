@@ -26,7 +26,7 @@ Cisco Catalyst 3560-CX (sw1) ── 192.168.10.2
    └── Dell OptiPlex 7060 — Proxmox "pve2" (192.168.10.20)
           └── pihole2 (LXC) ── 192.168.10.21   ← replica (Teleporter sync)
 ```
-See the full diagram: [network diagram](docs/network-diagram.drawio.png)
+See the full diagram: [network diagram](network-diagram.drawio.png)
 
 ## Technologies
 Proxmox VE 9.2 · LXC containers · Debian 13 · Pi-hole v6 · Cisco IOS (Catalyst 3560-CX) ·
