@@ -1,8 +1,8 @@
 # Project 3: Home DNS Server and Ad Blocker
-## Requirements (v1.1)
+## Requirements (v1.2)
 
-**Author:** <your name>
-**Date:** 2026-11-14
+**Author:** <Seldon Williams>
+**Date:** 2026-12-04
 **Status:** Approved for design
 
 ---
@@ -32,6 +32,10 @@ across many sites.
 | NFR-1 | Availability | If either DNS server is down, every device must still be able to resolve names. |
 | NFR-2 | Performance | Measured from the laptop: cached lookups answer in under 40 ms; uncached lookups answer in under 110 ms. |
 | NFR-3 | Security | The admin page must be password-protected, and only the two household admins may change settings. |
+
+**NFR-2 measurement method (v1.2):** From the admin laptop (note wired or Wi-Fi),
+run one warm-up `Resolve-DnsName` first. Test 3+ domains not looked up recently;
+time each twice (uncached, then cached). Pass = the **median** meets the target.
 
 ## 4. Constraints
 
@@ -70,3 +74,4 @@ across many sites.
 |---------|------|--------|--------|
 | 1.0 | 2026-11-14 | Initial requirements | — |
 | 1.1 | 2026-11-24 | DHCP for the house moves to the Archer BE400. Added test T8 (no IPv6 bypass) | Xfinity gateway can't hand out custom DNS or disable DHCP (evidence 2026-11-15) |
+| 1.2 | 2026-12-04 | Defined NFR-2 measurement method | First-run tool overhead gave a false 509 ms result |
