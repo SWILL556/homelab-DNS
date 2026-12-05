@@ -1,7 +1,7 @@
 # Project 3: Home DNS Server and Ad Blocker
 ## Requirements (v1.2)
 
-**Author:** <Seldon Williams>
+**Author:** Seldon Williams
 **Date:** 2026-12-04
 **Status:** Approved for design
 
