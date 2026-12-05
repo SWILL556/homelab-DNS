@@ -16,9 +16,9 @@ matches future VLAN IDs (10 house, 20 lab, 30 IoT, 99 mgmt).
 | Range | Purpose | Assigned |
 |-------|---------|----------|
 | .1 | Default gateway | BE400 |
-| .2–.9 | Network gear | .2 Cisco 3560-CX mgmt (future) |
-| .10–.19 | GMKtec ("lab") | .10 pve1 (Proxmox), .11 pihole1 (LXC) |
-| .20–.29 | OptiPlex ("prod") | .20 pve2 (Proxmox), .21 pihole2 (LXC), .22 jellyfin (LXC) |
+| .2–.9 | Network gear | .2 Cisco 3560-CX mgmt (sw1) |
+| .10–.19 | GMKtec ("lab") | .10 pve (Proxmox), .11 pihole1 (Ct101) |
+| .20–.29 | OptiPlex ("prod") | .20 pve2 (Proxmox), .21 pihole2 (LXC), .22 jellyfin (LXC), .23 vaultwarden (planned) |
 | .50–.99 | Lab VMs | .50 lab-ubuntu01 |
 | .100–.199 | DHCP pool | Clients |
 | .200–.254 | Spare / future static | |
